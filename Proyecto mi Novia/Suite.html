@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suite Deluxe - Posada Elegante</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Posada Elegante</div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="Index.html">Inicio</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="index.html#habitaciones">Habitaciones ▼</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="suite-deluxe.html">Suite Deluxe</a></li>
+                        <li><a href="habitacion-doble.html">Habitación Doble</a></li>
+                        <li><a href="habitacion-individual.html">Habitación Individual</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="index.html#servicios">Servicios ▼</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html#restaurante">Restaurante</a></li>
+                        <li><a href="index.html#spa">Spa</a></li>
+                        <li><a href="index.html#eventos">Eventos</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#contacto">Contacto</a>
+                </li>
+                <li class="nav-item">
+                    <button id="login-btn">Login</button>
+                </li>
+                <li class="nav-item">
+                    <button id="register-btn">Register</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="room-detail">
+            <h1>Suite Deluxe</h1>
+            <img src="https://via.placeholder.com/800x400?text=Suite+Deluxe" alt="Suite Deluxe" class="room-image">
+            <p>Disfruta de la máxima comodidad en nuestra Suite Deluxe, con vistas panorámicas, jacuzzi privado y servicios exclusivos. Ideal para parejas o familias pequeñas.</p>
+            <ul>
+                <li>Espacio: 50 m²</li>
+                <li>Cama King Size</li>
+                <li>Jacuzzi y balcón privado</li>
+                <li>Desayuno incluido</li>
+            </ul>
+            <p class="price">Precio por noche: $250 USD</p>
+            <button class="reserve-btn">Reservar Ahora</button>
+        </section>
+    </main>
+
+    <!-- Modal para Login -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login</h2>
+            <form id="login-form">
+                <input type="email" id="login-email" placeholder="Email" required>
+                <input type="password" id="login-password" placeholder="Contraseña" required>
+                <button type="submit">Iniciar Sesión</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal para Register -->
+    <div id="register-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Register</h2>
+            <form id="register-form">
+                <input type="text" id="register-username" placeholder="Nombre de Usuario" required>
+                <input type="email" id="register-email" placeholder="Email" required>
+                <input type="password" id="register-password" placeholder="Contraseña" required>
+                <button type="submit">Registrarse</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
